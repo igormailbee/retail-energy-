@@ -82,6 +82,8 @@ st.markdown("""
     }
 @media (min-width: 769px) { section[data-testid="stSidebar"] { min-width: 315px !important; max-width: 315px !important; } }
 @media (max-width: 768px) { .block-container { padding: 0.7rem 0.65rem !important; } .hero-title { font-size: 1.15rem !important; } .stTabs [data-baseweb="tab-list"] { overflow-x: auto !important; flex-wrap: nowrap !important; } .stTabs [data-baseweb="tab"] { height: 38px !important; padding: 0 12px !important; font-size: 0.86rem !important; white-space: nowrap !important; flex-shrink: 0 !important; } }
+@media (min-width: 769px) { section[data-testid="stSidebar"] { min-width: 315px !important; max-width: 315px !important; } }
+@media (max-width: 768px) { .block-container { padding: 0.7rem 0.65rem !important; } .hero-title { font-size: 1.15rem !important; } .stTabs [data-baseweb="tab-list"] { overflow-x: auto !important; flex-wrap: nowrap !important; } .stTabs [data-baseweb="tab"] { height: 38px !important; padding: 0 12px !important; font-size: 0.86rem !important; white-space: nowrap !important; flex-shrink: 0 !important; } }
 </style>
 """, unsafe_allow_html=True)
 
